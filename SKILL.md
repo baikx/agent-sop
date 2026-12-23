@@ -8,7 +8,7 @@ description: Initialize or onboard a repository to the Agent SOP — single chec
 目标：把一个仓库接入 Agent SOP，让 Agent 在约束内工作，而不是靠对话里肉眼调试。
 
 所有脚本都在本 skill 目录下，用绝对路径调用：`$SKILL_DIR/scripts/<name>.sh`
-（`$SKILL_DIR` = 本 SKILL.md 所在目录；被安装后通常是 `~/.agents/skills/agent-sop` 等符号链接）。
+（`$SKILL_DIR` = 本 SKILL.md 所在目录；被安装后通常是 `~/.pi/agent/skills/agent-sop`、`~/.claude/skills/agent-sop` 或 `~/.codex/skills/agent-sop`）。
 
 ## 流程（严格按序，先问后写）
 

@@ -27,6 +27,7 @@ EOF
 }
 
 link_skill "$HOME/.agents/skills"
+link_skill "$HOME/.pi/agent/skills"
 link_skill "$HOME/.claude/skills"
 link_skill "$HOME/.codex/skills"
 gate "$HOME/.pi/agent/AGENTS.md"

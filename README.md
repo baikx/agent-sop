@@ -17,7 +17,7 @@ cd agent-sop
 
 | 工具 | 技能目录 | 全局指令文件 |
 |---|---|---|
-| pi | `~/.agents/skills/agent-sop` | `~/.pi/agent/AGENTS.md` |
+| pi | `~/.pi/agent/skills/agent-sop`（同时链接 `~/.agents/skills/agent-sop`） | `~/.pi/agent/AGENTS.md` |
 | Claude Code | `~/.claude/skills/agent-sop` | `~/.claude/CLAUDE.md` |
 | Codex | `~/.codex/skills/agent-sop` | `~/.codex/AGENTS.md` |
 
