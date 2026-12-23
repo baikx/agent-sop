@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# agent-sop pre-commit: block the commit unless the full check passes.
+# Installed at .git/hooks/pre-commit (or called from husky/lefthook).
+root="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+exec "$root/.sop/verify.sh"
